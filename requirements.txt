@@ -1,0 +1,14 @@
+# hardware-scanner dependencies
+# Core
+pyusb>=1.2.1
+bleak>=0.21.1
+zeroconf>=0.128.0
+flask>=3.0.0
+
+# Optional enhanced network scanning
+scapy>=2.5.0
+python-nmap>=0.7.1
+
+# Optional: richer hardware info
+# pyserial>=3.5       # for serial/COM port devices
+# smbus2>=0.4.3       # for SMBus/I2C devices (Linux)
